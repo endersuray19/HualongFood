@@ -1,6 +1,7 @@
 <template>
   <div>
-    <NuxtRouteAnnouncer />
-    <NuxtWelcome />
+    <NuxLayout>
+      <NuxPage />
+    </NuxLayout>
   </div>
 </template>
